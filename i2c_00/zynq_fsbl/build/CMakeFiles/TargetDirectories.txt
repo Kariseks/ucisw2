@@ -1,0 +1,3 @@
+/home/karol-pc/Documents/ucisw_2/i2c_00/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+/home/karol-pc/Documents/ucisw_2/i2c_00/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+/home/karol-pc/Documents/ucisw_2/i2c_00/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

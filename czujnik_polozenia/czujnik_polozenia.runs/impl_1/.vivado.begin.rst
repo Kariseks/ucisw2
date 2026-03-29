@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="karol-pc" Host="karol-pc-MS-7D75" Pid="7616" HostCore="24" HostMemory="63362740">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="karol-pc" Host="karol-pc-MS-7D75" Pid="82701" HostCore="24" HostMemory="63362740">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="karol-pc" Host="karol-pc-MS-7D75" Pid="190375" HostCore="24" HostMemory="63362740">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="karol-pc" Host="karol-pc-MS-7D75" Pid="229764" HostCore="24" HostMemory="63362740">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="karol-pc" Host="karol-pc-MS-7D75" Pid="9444" HostCore="24" HostMemory="63362736">
+    </Process>
+</ProcessHandle>

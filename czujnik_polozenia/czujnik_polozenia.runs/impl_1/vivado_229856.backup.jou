@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1.1 (64-bit)
+# SW Build 6233196 on Thu Sep 11 21:27:11 MDT 2025
+# IP Build 6232796 on Fri Sep 12 01:46:16 MDT 2025
+# SharedData Build 6233195 on Thu Sep 11 17:56:43 MDT 2025
+# Start of session at: Sat Mar 28 23:26:11 2026
+# Process ID         : 229856
+# Current directory  : /home/karol-pc/project_1/project_1.runs/impl_1
+# Command line       : vivado -log design_1_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
+# Log file           : /home/karol-pc/project_1/project_1.runs/impl_1/design_1_wrapper.vdi
+# Journal file       : /home/karol-pc/project_1/project_1.runs/impl_1/vivado.jou
+# Running On         : karol-pc-MS-7D75
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : AMD Ryzen 9 9900X 12-Core Processor
+# CPU Frequency      : 5584.364 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 64883 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 73473 MB
+# Available Virtual  : 62062 MB
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace
